@@ -92,12 +92,12 @@ npm run dev
 
 <p align="center">
   <img src="screenshots/home.png" alt="Home Page" width="350"/>
-  <img src="screenshots/underweight.png" alt="Underweight Result" width="350"/>
+  <img src="screenshots/under-weight.png" alt="Underweight Result" width="350"/>
 </p>
 
 <p align="center">
-  <img src="screenshots/normalweight.png" alt="Normal Weight Result" width="350"/>
-  <img src="screenshots/overweight.png" alt="Overweight Result" width="350"/>
+  <img src="screenshots/normal-weight.png" alt="Normal Weight Result" width="350"/>
+  <img src="screenshots/over-weight.png" alt="Overweight Result" width="350"/>
 </p>
 
 <p align="center">
