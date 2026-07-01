@@ -90,13 +90,19 @@ npm run dev
 
 ## 📷 Screenshots
 
-### Home Page
+<p align="center">
+  <img src="screenshots/home.png" alt="Home Page" width="350"/>
+  <img src="screenshots/underweight.png" alt="Underweight Result" width="350"/>
+</p>
 
-![Home](screenshots/home.png)
+<p align="center">
+  <img src="screenshots/normalweight.png" alt="Normal Weight Result" width="350"/>
+  <img src="screenshots/overweight.png" alt="Overweight Result" width="350"/>
+</p>
 
-### BMI Result
-
-![BMI Result](screenshots/result.png)
+<p align="center">
+  <img src="screenshots/obesity.png" alt="Obesity Result" width="350"/>
+</p>
 
 ---
 
